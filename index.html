@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Huninn&family=Mochiy+Pop+One&family=Noto+Sans+TC&display=swap" rel="stylesheet">
+    <title>薛子榆42|個人部落格</title>
+    <style>
+        body {
+            min-height: 100vh;
+            background-color: #d2e1f2;
+            background-image:url("background.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            font-family: "Huninn", sans-serif;
+        }
+        header {
+            width: 85%;
+            max-width: 1100px;
+            margin: 60px auto;
+            padding: 50px 20px;
+            text-align: center;
+            background-color: #fffdf5;
+            border: 5px double #c9b69b;
+            border-radius: 25px;
+            box-shadow: 0 5px 15px rgba(80, 110, 140, 0.15);
+        }
+        header h1{
+            text-align: center;
+            background: none;
+            color: #496779;
+            padding: 0;
+            margin-bottom: 25px;
+            font-family: "Mochiy Pop One", "Noto Sans TC", sans-serif;
+        }
+        main{
+            padding-left:clamp(15px,4vw,80px);
+            padding-right:clamp(15px,4vw,80px);
+        }
+        .section1 p {
+            padding-left:clamp(40px,4vw,80px);
+            padding-right:clamp(40px,4vw,80px);
+        }
+        .info {
+            margin: 30px auto;
+            border-collapse: collapse;
+        }
+        .info td {
+            vertical-align: middle;
+            text-align: center;
+            padding: 10px 25px;
+        }
+        .info p {
+            margin: 0;
+            line-height: 1.5;
+        }
+        .sk p{
+            margin: 40px 25px;
+            border-collapse: collapse;
+        }
+        #section2 p{
+            margin: auto 25px;
+            border-collapse: collapse;
+        }
+        #section7 {
+            text-align: center;
+        }
+        .ig-embed {
+            width: 360px;
+            zoom: 0.8;
+            margin: 20px auto;
+        }
+        @media (max-width: 600px) {
+            .ig-embed {
+                zoom: 0.75;
+            }
+        }
+        .ig img,p {
+            padding-left: 40px;
+            vertical-align: top;
+        }
+        .work-container {
+            display: flex;
+            gap: 24px;
+            overflow-x: auto;
+            padding: 15px 5px 25px;
+            scroll-snap-type: x mandatory;
+        }
+
+        /* 卡片本體 */
+        .work-card {
+            flex: 0 0 300px;
+            padding: 15px;
+            background: #f0f5f9;
+            border-radius: 16px;
+            scroll-snap-align: start;
+        }
+
+        /* 圖片 */
+        .work-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        /* 影片及音樂播放器 */
+        .work-card iframe {
+            width: 100%;
+            border: none;
+            border-radius: 12px;
+        }
+
+        /* 標題 */
+        .work-card h3 {
+            text-align: center;
+            color: #536f89;
+            margin-top: 10px;
+            margin-bottom: 7px;
+        }
+
+        /* 介紹文字 */
+        .work-card p {
+            color: #899aaa;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        /* 詳細介紹連結 */
+        .work-card a {
+            color: #7295b2;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .work-card a:hover {
+            text-decoration: underline;
+        }
+        #section6{
+            margin: 25px auto;
+            border-collapse: collapse;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>薛子榆的個人部落格</h1>
+        <nav>
+            <a href="#section1">關於我</a>
+            <a href="#section2">個人經歷</a>
+            <a href="#section4">自媒體經歷</a>
+            <a href="#section5">個人作品集</a>
+            <a href="#section6">學習心得與反思</a>
+        </nav>
+    </header>
+
+    <!-- 主內容區 -->
+    <main>
+        <!---個人介紹--->
+        <article id="section1">
+            <head>  
+                <h2>關於我</h2>
+            </head>
+            <table class="info">
+                <tr>
+                    <td><img src="me.jpg" height="230" width="300" alt="It's ME!"></td>
+                    <td><h1><strong>薛子榆</strong></h1></td>
+                    <td>
+                        <p>誕生日：2007/02/16</p>   
+                        <a href="https://www.ntue.edu.tw/">國立台北教育大學</a>資二甲學生</p>
+                    </td>
+                </tr>
+            </table>
+            <table class="sk">
+                <tr>
+                    <td><h2>興趣與專長</h2></td>
+                    <td><p>興趣愛好是日本和韓國的偶像，平時喜歡看日文的歌詞和跟唱(韓國的也會)，感受歌詞和歌曲本身傳遞的想法和力量，也會觀劇同時精進自己的日文能力。<br>
+                    我喜歡偶爾翻看相簿，看看過去捕捉的瞬間，在不同地方和不同人創造的回憶。有些是自己的照片，有些是偶像的照片，有些是和朋友一起拍下的合照，
+                    光是看過一遍都可以重新感受到當下的幸福。<br>
+                    專長是能夠日語會話，依靠平常追星和觀劇的經驗熟悉當地人平常簡單對話與閱讀文章。<br>
+                    擁有親和力和耐心，在工作環境中常擔任協調者的身分。我喜歡與人溝通互動，也常被說是好聊且友善的人。
+                </p></td>
+                </tr>
+                <tr>
+                    <td><h2>未來發展方向</h2></td>
+                    <td><p>
+                        在日文方面希望可以在台灣先考過N2，如果由時間和金錢的話想到日本的大學交換一個學期，不僅是可以體驗當地文化，也可以看看在不同國家的相同領域有哪些不一樣的地方。<br>
+                        在事業方面，個人期許未來可以走向開發實體應用層面的地方，希望能在大三大四的時候去實習半年到一年提前接觸公司環境與實際工作內容，以便探索自己真正想要往哪裡發展。
+                        希望可以靠自己想像和程式能力實現自己想要做的東西!
+                    </p></td>
+                </tr>
+            </table>
+                
+
+        </article>
+
+        <section id="section2">
+            <h2>個人經歷</h2>
+            <h3></h3>
+            <p>
+                
+            </p>
+            <table class="sk">
+                <tr>
+                    <td><h3>教育背景</h3></td>
+                    <td><p>
+                        1. 最高學歷：新竹女中畢業
+                        2. 就讀學校：國立台北教育大學
+                        3. 科系／主修：資訊科學系
+                        4. 就學期間：2025年至今。
+                    </p></td>
+                </tr>
+                <tr>
+                    <td><h3>個人學習經歷</h3></td>
+                    <td><p>
+                        高中時期的多項幹部經歷：風紀、圖書、學藝、班長<br>
+                        在高中時就讀自然組並選修程式課程奠定想要往資訊方面發展的基礎。
+                    </p></td>
+                </tr>
+                <tr>
+                    <td><h3>工作經歷</h3></td>
+                    <td><p>
+                        大一上學期：補習班輔導老師<br>
+                        大二暑假：義傳科技公司打工一個月
+                    </p></td>
+                </tr>
+                <tr>
+                    <td><h3>專業技能與工具使用能力</h3></td>
+                    <td><p>
+                        經過目前的大學學業，可以基礎的使用C++、JAVA以及運用HTML寫網站與美編。
+                    </p></td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="section4">
+            <h2>自媒體經歷</h2>
+            <table class="ig">
+                <tr>
+                    <td><div class="ig-embed"><blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/C6JHcoayRsi/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"><div style="padding:16px;"> <a href="https://www.instagram.com/reel/C6JHcoayRsi/?utm_source=ig_embed&amp;utm_campaign=loading" style=" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;" target="_blank"> <div style=" display: flex; flex-direction: row; align-items: center;"> <div style="background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;"></div> <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;"> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;"></div> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;"></div></div></div><div style="padding: 19% 0;"></div> <div style="display:block; height:50px; margin:0 auto 12px; width:50px;"><svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-511.000000, -20.000000)" fill="#000000"><g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g></g></g></svg></div><div style="padding-top: 8px;"> <div style=" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;">在 Instagram 查看這則貼文</div></div><div style="padding: 12.5% 0;"></div> <div style="display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;"><div> <div style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);"></div> <div style="background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;"></div><div style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);"></div></div><div style="margin-left: 8px;"> <div style=" background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;"></div><div style=" width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg)"></div></div><div style="margin-left: auto;"> <div style=" width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);"></div> <div style=" background-color: #F4F4F4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);"></div> <div style=" width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);"></div></div></div> <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center; margin-bottom: 24px;"> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 224px;"></div> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 144px;"></div></div></a><p style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;"><a href="https://www.instagram.com/reel/C6JHcoayRsi/?utm_source=ig_embed&amp;utm_campaign=loading" style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;" target="_blank">Chinese little classroom（@lets_learn_chinese_every_day）分享的貼文</a></p></div></blockquote></div>
+                        <script async src="//www.instagram.com/embed.js"></script></td>
+                    <td>
+                        <img src="ig.png" height="250"px width="700"px alt="哀居帳號照片">
+                        <p>
+                            這是我和朋友在高二時為了有趣一同創建的ig帳號，算是我們滿引以為傲的小小作品。
+                        </p>
+                    </td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="section5">
+            <h2>個人作品集♡</h2>
+            <section class="portfolio">
+            <div class="work-container">
+                <div class="work-card">
+                <img src="礁島一.jpg" alt="作品一">
+                <h3>我的礁島想像</h3>
+                <p>創作發想是以我喜歡的女團的團體概念為基礎。一個我想像中奇幻、美好、充滿愛的烏托邦，在描述的時候腦中的畫面像是有些神話中會出現的場景。<br>
+                    因為想要夢幻美好的感覺以及烏托邦的不真實感，所以在顏色選用上選擇彩色，也使用很多半透明的水晶這種無論在誰眼中都很美麗動人的元素。<br>
+                    而鯨魚是那個女團的核心代表動物，讓鯨魚擱淺在陸上很有超現實主義。
+                </p>
+                <p>使用工具：gemini</p>
+                </div>
+
+                <div class="work-card">
+                <img src="痛包.png" alt="作品二">
+                <h3>從AI商品到廣告文案</h3>
+                <p>
+                    創造這個商品是為了自己可以日常使用，而且考慮到近期有演唱會的需求但找不到適合的痛包，所以想說可以結合平常看到的日系風格和粉絲群體的穿搭風格設計一個。
+                    這個包的主要功能是在裝得下演唱會需要帶的物品之外，包包外側有一塊透明夾層可以放偶像裝飾物，有手提和肩背兩種使用方法，整體風格精緻但不會太張揚。
+                    使用到的工具是
+                </p>
+                <p>使用工具：gemini</p>
+                <details>
+                    <summary>點我查看廣告文案</summary>
+                    <p>
+                        🎉 STAY們！準備好大巨蛋見了嗎？！ 🎉
+                        是不是跟我一樣，已經開始期待 12月12日 Stray Kids 在大巨蛋的盛大開唱了呢？✨<br>
+                        這不只是場演唱會，更是我們團聚、為孩子們應援的盛宴！🔥 為了這個重要日子，我們特別推出這款專為 STAY 打造的 「SKZOO 應援痛包」！<br>
+                        看看這透明寬敞的展示區，完美容納你的寶貝 SKZOO 娃娃們，讓牠們也能陪你一起在大巨蛋放聲尖叫、盡情狂歡！(●´∀｀●) 而且，包包本身的容量非常驚人！😱<br>
+                        除了娃娃外，還能輕鬆放入手燈（對，就是那支最重要的應援棒！）、行充、錢包、護照……所有觀看演唱會的必備小物，一個包通通搞定，再也不用擔心手忙腳亂啦！🙌 包包採用肩背、側背兩用設計，不管你喜歡怎麼背，都能舒適無負擔。<br>
+                        包包特色：<br>
+                        專為 SKZOO 設計的透明展示區： 讓你的愛寵成為最吸睛的焦點！<br>
+                        超大容量： 手燈、周邊、生活小物一包收納！<br>
+                        雙重背法： 肩背、側背隨心切換！<br>
+                        低調優雅黑色款： 搭配蕾絲蝴蝶結，實用又不失甜美感。🎀<br>
+                        預購詳情：<br>
+                        預購期間： 即日起至 [日期]<br>
+                        預購連結： [連結] (請點擊 BIO 連結)<br>
+                        發貨時間： 預計於 11月底前 陸續發貨，確保大家能穿戴得體地參加演唱會！🎁<br>
+                        STAY們，數量有限，先搶先贏喔！快快把它帶回家，讓我們一起在大巨蛋，穿上最酷的應援包，給 Stray Kids 最強大的應援！💪<br>
+                        #StrayKids #STAY #大巨蛋演唱會 #SKZOO #應援痛包 #KPOP #Fandom #預購中<br>
+                    </p>
+                </details>
+                </div>
+
+                <div class="work-card">
+                <audio controls><source src="google lyria.mp3" type="audio/mpeg"></audio>
+                <h3>Google Lyria 3.5生成式音樂</h3>
+                <p>
+                    我想要一首帶有明朗的青春感、節奏推進感，並且逐漸堆疊到搖滾式情緒爆發的電子流行樂。<br>
+                    歌曲給人的感覺希望是可以表達女孩之間青春時期的美好情誼，有一點糾葛，但是與友誼並肩的愛情。<br>
+                    聽起來的感覺會是歡快明朗的，但暗藏著一點點的悲傷，聲音特色希望是明亮有力量的
+                </p>
+                <p>使用工具：google lyria 3.5</p>
+                </div>
+
+                <div class="work-card">
+                <iframe src="https://suno.com/embed/dcb84a6e-e996-4187-8725-60968a59e4f3" width="760" height="240" frameborder="0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"><a href="https://suno.com/song/dcb84a6e-e996-4187-8725-60968a59e4f3">Listen on Suno</a></iframe>
+                <h3>Suno AI 音樂創作</h3>
+                <p>
+                    歌詞內容主要是描述一個在感情裡的偏執狂的內心想法，有先將想要的歌曲風格給gemini請他幫我修飾更專業術語好讓suno能抓到我想要的感覺。<br>
+                    融合了暗黑戲劇流行能量的J-Pop舞曲；快速剪輯的電子音效和清脆的合成器音色；音域寬廣、受Vocaloid啟發的合成人聲攀升至高音，副歌部分則以層疊和聲收尾；<br>
+                    程序化的舞曲鼓點、明亮的琶音器和獨特的和弦切分音，共同驅動著輕快而富有節奏感的律動。
+                </p>
+                <p>使用工具：gemini、suno</p>
+                </div>
+
+                <div class="work-card">
+                <video controls width="100%"><source src="期中.mp4" type="video/mp4"></video>
+                <h3>期中專案作品</h3>
+                <p>
+                    我們的故事大綱是有一位黃髮小女孩在樹林裡遊玩，某一天看見一位面無表情的藍髮小女孩便邀請她一起遊玩<br>
+                    在日漸相處下藍髮小女孩慢慢有了笑容，但一舉一動卻和黃髮小女孩越來愈像的輕懸疑故事。<br>
+                    製作過程：我們先使用gemini生成出分鏡的提示詞，再將這些提示詞給google flow、manus等影片生成ai，最後使用剪輯軟體將影片片段和想要的配樂合在一起。
+                </p>
+                <p>使用工具：gemini、google flow、manus、suno、clideo</p>
+                </div>
+            </div>
+            </section>
+        </section>
+
+        <section id="section6">
+            <h2>學習心得與反思</h2>
+            <p>
+                這學期我第一次學習到html平常常看見的東西到底是怎麼寫出來的，沒想到一個短短的網站背後需要有這麼多格式去操控，也發覺科技的厲害因為使用vs code寫起來方便很多。<br>
+                我目前最滿意的作品果然還是這個網頁，之前想創立網頁都是用外面開方好的網例如link，但是操作起來不是很方便而且有些地方也沒辦法完全達到我想要的效果，現在學會怎麼寫之後可以完全實現之前的想法。<br>
+                但寫下來還是會遇到許多困難，就像前面說的有太多種控制版面的碼需要學習，所以常常需要上網查找資料或詢問AI才可以解決，不過過程中也可以一邊學習。<br>
+            </p>
+        </section>
+
+        <section id="section7">
+            <h2>つづく 未完待續...</h2>
+        </section>
+    </main>
+
+    <!---頁尾區--->
+    <footer>
+        <p>聯絡我：tzuyu.hsueh@gmail.com</p>
+        <p><time datetime="2026-11-17">最後更新日期:：2026年12月22日</time></p>
+        <p>&copy; 2026 薛子榆. All rights reserved.</p>
+    </footer>
+</body>
+</html>
